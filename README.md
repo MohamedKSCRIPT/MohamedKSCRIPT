@@ -1,1 +1,26 @@
-# ProdigyK
+<div align="center">
+
+<img src="./assets/banner.svg" alt="ProdigyK" width="100%"/>
+ 
+![Gif](https://media1.tenor.com/m/bfnRKU6dbdcAAAAC/black.gif)
+
+**Software Developer and Programmer**
+
+<img src="./assets/divider.png" width="85%">
+
+## ✦  Languages   ✦   
+
+![Python](https://img.shields.io/badge/-language?style=for-the-badge&logo=python&logoColor=%23ffff00&logoSize=auto&label=python&labelColor=2c2d2d&color=%23ffff00)
+![Cpp](https://img.shields.io/badge/-language?style=for-the-badge&logo=cplusplus&logoColor=%2300599C&logoSize=auto&label=C%2B%2B&labelColor=2c2d2d&color=%2300599C)
+![Rust](https://img.shields.io/badge/-language?style=for-the-badge&logo=rust&logoSize=auto&label=rust&labelColor=2c2d2d&color=443327)
+
+<sub>Licenses: MIT and MPL-2.0</sub>    
+
+<img src="./assets/divider.png" width="85%">
+
+
+## ✦ Find Me ✦
+
+[![Youtube](https://img.shields.io/badge/-language?style=for-the-badge&logo=youtube&logoSize=auto&label=youtube&labelColor=%23000000&color=%23000000&cacheSeconds=https%3A%2F%2Fwww.youtube.com%2F%40prod1gyK
+)](https://www.youtube.com/@prod1gyK)
+</div>
