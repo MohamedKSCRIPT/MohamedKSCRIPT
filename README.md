@@ -8,7 +8,20 @@
 
 <img src="./assets/divider.png" width="85%">
 
-## ✦  Languages   ✦   
+
+## ✦ Projects and repositories ✦
+<br/>
+
+| Project | Type | About |
+| :--     | :--  | :-- |
+| [**NetVitals**](https://github.com/BinaryAbyss-Studios/NetVitals-CLI) | CLI | Network Research and CyberSecurity Analysis, Testing, and Cracking.|
+|
+
+<br/>
+
+## ✦  Languages   ✦  
+
+<br/>
 
 ![Python](https://img.shields.io/badge/-language?style=for-the-badge&logo=python&logoColor=%23ffff00&logoSize=auto&label=python&labelColor=2c2d2d&color=%23ffff00)
 ![Cpp](https://img.shields.io/badge/-language?style=for-the-badge&logo=cplusplus&logoColor=%2300599C&logoSize=auto&label=C%2B%2B&labelColor=2c2d2d&color=%2300599C)
