@@ -2,7 +2,7 @@
 
 <img src="./assets/banner.svg" alt="ProdigyK" width="100%"/>
  
-![Gif](https://media1.tenor.com/m/bfnRKU6dbdcAAAAC/black.gif)
+![Gif](./assets/preview.gif)
 
 **Software Developer and Programmer**
 
@@ -36,4 +36,7 @@
 
 [![Youtube](https://img.shields.io/badge/-language?style=for-the-badge&logo=youtube&logoSize=auto&label=youtube&labelColor=%23000000&color=%23000000&cacheSeconds=https%3A%2F%2Fwww.youtube.com%2F%40prod1gyK
 )](https://www.youtube.com/@prod1gyK)
+[![Discord](https://img.shields.io/badge/-Media?style=for-the-badge&logo=discord&logoColor=f9f9f9&logoSize=auto&label=discord&labelColor=000000&color=000000
+)](https://discord.gg/kYE4xSajV6)
+
 </div>
